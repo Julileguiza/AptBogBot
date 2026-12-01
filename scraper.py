@@ -26,7 +26,7 @@ MIN_HABITACIONES = 2
 # Barrios estrictamente dentro del polígono
 BARRIOS_PERMITIDOS = [
     # Suba Oriental (al sur de Colina/153 y oriente de Av. Boyacá / Titán Plaza)
-    "colina campestre", "la colina", "gratamira", "iberia", "ciudad jardin norte",
+    "colina campestre", "la colina", "santa helena", "parque la colina", "gratamira", "iberia", "ciudad jardin norte",
     "covadonga", "mazuren", "prado veraniego", "prado pinzon", "alcala",
     "nueva autopista", "tierra linda", "spring", "sotileza", "niza", "niza norte",
     "niza suba", "niza antigua", "puente largo", "pasadena", "alhambra",
